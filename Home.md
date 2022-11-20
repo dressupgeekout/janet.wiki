@@ -1,6 +1,6 @@
 This is **dressupgeekout/janet**, which is Charlotte Koch's branch of Janet featuring optimizations for the **Atari ST** (and perhaps other 68000-based machines like the Macintosh and the Amiga, too).
 
-The goal is provide users of this computers with a modern and suitable Lisp. Janet was chosen to fulfill this role because of its small footprint and its likeness to Lua.
+The goal is provide users of these computers with a modern and suitable Lisp. Janet was chosen to fulfill this role because of its small footprint and its likeness to Lua.
 
 
 ## My hardware
