@@ -6,3 +6,15 @@ The goal is provide users of these computers with a modern and suitable Lisp. Ja
 ## My hardware
 
 I test this branch of Janet with my **Atari 1040 STF** from 1987 with **Rainbow TOS 1.04**.
+
+
+## How to build
+
+Get a hold of the **m68k-atari-mint cross-tools.** You can download them from here, or you could build them yourself:
+
+- http://vincent.riviere.free.fr/soft/m68k-atari-mint/
+- https://tho-otto.de/crossmint.php
+
+In the `atari` branch of dressupgeekout/janet there is a script `build_atari.sh`. It will run `make` for you, with extra command-line options that take care of the cross-compilation.
+
+The resulting binary is found in `build/janet`. You should rename it to `JANET.TOS` or `JANET.TTP` when you install it to your Atari machine, though.
