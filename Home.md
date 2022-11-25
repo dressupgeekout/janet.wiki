@@ -2,6 +2,8 @@ This is **dressupgeekout/janet**, which is Charlotte Koch's branch of Janet feat
 
 The goal is provide users of these computers with a modern and suitable Lisp. Janet was chosen to fulfill this role because of its small footprint and its likeness to Lua.
 
+A stretch-goal is to make bindings for GEM, which would allow one to make graphical apps for the Atari ST entirely in Janet.
+
 
 ## My hardware
 
